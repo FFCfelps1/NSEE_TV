@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NSEE Orbital Intro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Rajdhani:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="splash" aria-label="Splash NSEE">
+      <div class="splash-glow" aria-hidden="true"></div>
+      <img src="assets/nsee_azul.svg" alt="Logo NSEE" class="splash-logo" />
+      <p class="splash-text">Inicializando sistema orbital</p>
+    </section>
+
+    <main id="scene" aria-hidden="true">
+      <canvas id="orbital-canvas" aria-label="Animacao de objetos orbitando o logo NSEE"></canvas>
+
+      <div class="maua-corner-logo" aria-label="Logo Instituto Maua de Tecnologia">
+        <img src="assets/maua_branco.svg" alt="Logo Maua" />
+      </div>
+
+      <div class="center-logo" aria-hidden="true">
+        <img src="assets/nsee_branco.svg" alt="" />
+      </div>
+
+      <aside class="side-panel side-panel-left" aria-label="Sobre o NSEE">
+        <h2>NSEE</h2>
+        <p>
+          O <strong>Nucleo de Sistemas Eletronicos Embarcados</strong> e um grupo de pesquisa e
+          desenvolvimento do Instituto Maua de Tecnologia (IMT), dedicado a construir solucoes
+          tecnologicas com foco em engenharia, rigor tecnico e aplicacao direta em problemas reais
+          da industria, da ciencia e do setor espacial.
+        </p>
+        <div class="panel-tags" aria-hidden="true">
+          <span>IA Aplicada</span>
+          <span>Ciencia de Dados</span>
+          <span>Instrumentacao Espacial</span>
+        </div>
+      </aside>
+
+      <aside class="side-panel side-panel-right" aria-label="Atuacao e parcerias do NSEE">
+        <h2>Atuacao e Parcerias</h2>
+        <p>
+          Nossa atuacao abrange instrumentacao espacial, inteligencia artificial aplicada a saude e
+          ciencia de dados, pesquisa em astrofisica e desenvolvimento de software e ferramentas de
+          visualizacao cientifica para telescopios de classe mundial, como o Giant Magellan
+          Telescope (GMT).
+        </p>
+        <p>
+          Mantemos parcerias ativas com ESA, DLR, GMTO, FMABC e universidades de pesquisa
+          internacionais, gerando impacto cientifico e tecnologico consistente.
+        </p>
+        <div class="panel-tags" aria-hidden="true">
+          <span>Astrofisica</span>
+          <span>Visualizacao Cientifica</span>
+          <span>Software para teste de telescopios</span>
+        </div>
+      </aside>
+    </main>
+
+    <noscript>
+      <div class="noscript-warning">
+        Esta experiencia precisa de JavaScript para animar as orbitas.
+      </div>
+    </noscript>
+
+    <script src="main.js" defer></script>
+  </body>
+</html>
